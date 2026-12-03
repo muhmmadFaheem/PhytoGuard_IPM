@@ -1,0 +1,82 @@
+{
+  "Tomato___Early_blight": {
+    "common_name": "Tomato Early Blight",
+    "scientific_pathogen": "Alternaria solani (Fungus)",
+    "symptoms": "Dark brown concentric rings ('target-board' spots) on older lower leaves, surrounded by a yellow halo.",
+    "cultural_control": "Remove and destroy infected lower leaves. Practice a 2–3 year crop rotation with non-solanaceous crops. Use drip irrigation to keep foliage dry.",
+    "biological_control": "Apply foliar sprays of Bacillus subtilis (Serenade) or Trichoderma harzianum bio-fungicides early in the season.",
+    "chemical_control": "Last resort (ETL: >10% leaf area affected): Apply Mancozeb 75% WP or Chlorothalonil strictly following pre-harvest intervals."
+  },
+  "Tomato___Late_blight": {
+    "common_name": "Tomato Late Blight",
+    "scientific_pathogen": "Phytophthora infestans (Oomycete)",
+    "symptoms": "Irregular water-soaked, pale green to dark brown lesions on leaves with white fuzzy mold on undersides during humid weather.",
+    "cultural_control": "Destroy volunteer tomato/potato plants and cull piles. Increase plant spacing for airflow and avoid overhead watering.",
+    "biological_control": "Preventative application of Copper octanoate (organic approved) or Bacillus amyloliquefaciens strains.",
+    "chemical_control": "Last resort (ETL: Immediate upon first detection in humid conditions): Cymoxanil + Mancozeb or Metalaxyl-M."
+  },
+  "Tomato___Bacterial_spot": {
+    "common_name": "Tomato Bacterial Spot",
+    "scientific_pathogen": "Xanthomonas campestris pv. vesicatoria (Bacterium)",
+    "symptoms": "Small, water-soaked, greasy dark spots on leaves and raised scabby spots on fruit; leaves turn yellow and drop.",
+    "cultural_control": "Use certified disease-free seeds/transplants. Avoid working in fields when foliage is wet. Sanitize pruning tools with 70% ethanol.",
+    "biological_control": "Apply bacteriophages specific to Xanthomonas or foliar sprays of Actigard (plant defense activator) and Bacillus pumilus.",
+    "chemical_control": "Last resort (ETL: >5% foliar incidence): Fixed copper hydroxide mixed with Mancozeb to overcome copper resistance."
+  },
+  "Tomato___Yellow_Leaf_Curl_Virus": {
+    "common_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "scientific_pathogen": "Begomovirus - TYLCV (Virus, transmitted by Whiteflies)",
+    "symptoms": "Severe stunting, upward curling and yellowing of leaf margins, and flower drop resulting in major yield loss.",
+    "cultural_control": "Install yellow sticky traps to monitor Bemisia tabaci (whiteflies). Use reflective silver mulches and fine insect-proof netting.",
+    "biological_control": "Release natural predators like Encarsia formosa (parasitic wasp) or apply Beauveria bassiana / Azadirachtin (Neem oil 3%).",
+    "chemical_control": "Last resort (ETL: >2 whiteflies per leaf): Imidacloprid or Thiamethoxam targeted at vector control (no chemical cures viruses)."
+  },
+  "Tomato___healthy": {
+    "common_name": "Healthy Tomato Foliage",
+    "scientific_pathogen": "None (Healthy Plant)",
+    "symptoms": "Uniform deep green leaf coloration, firm turgor, and absence of necrotic lesions, chlorosis, or pest feeding damage.",
+    "cultural_control": "Maintain balanced NPK fertilization, consistent soil moisture via drip irrigation, and weekly scouting.",
+    "biological_control": "Apply monthly root drenches of Trichoderma viride to maintain beneficial rhizosphere immunity.",
+    "chemical_control": "No chemical intervention required."
+  },
+  "Potato___Early_blight": {
+    "common_name": "Potato Early Blight",
+    "scientific_pathogen": "Alternaria solani (Fungus)",
+    "symptoms": "Dark, sunken circular lesions with concentric rings limited by leaf veins, leading to premature defoliation.",
+    "cultural_control": "Plant certified disease-free seed tubers. Ensure adequate nitrogen and potassium nutrition to reduce plant stress.",
+    "biological_control": "Foliar application of Trichoderma harzianum or Pseudomonas fluorescens at tuber initiation stage.",
+    "chemical_control": "Last resort (ETL: >5–10% foliage infection): Azoxystrobin or Difenoconazole rotated to prevent resistance."
+  },
+  "Potato___Late_blight": {
+    "common_name": "Potato Late Blight",
+    "scientific_pathogen": "Phytophthora infestans (Oomycete)",
+    "symptoms": "Rapidly expanding dark brown/black water-soaked blotches on leaf tips and stems, emitting a foul odor in wet conditions.",
+    "cultural_control": "Hill soil high around stems to protect tubers from spores. Kill vines 2 weeks before harvest to prevent tuber rot.",
+    "biological_control": "Preventative bio-fungicide sprays containing Bacillus subtilis QST 713 prior to canopy closure.",
+    "chemical_control": "Last resort (ETL: Single lesion detected under high humidity): Mandipropamid or Fluopicolide."
+  },
+  "Potato___healthy": {
+    "common_name": "Healthy Potato Foliage",
+    "scientific_pathogen": "None (Healthy Plant)",
+    "symptoms": "Vigorous compound green leaves with no water-soaked lesions, yellowing, or fungal sporulation.",
+    "cultural_control": "Continue proper hilling, weed management, and balanced potassium fertilization for optimal tuber bulking.",
+    "biological_control": "Encourage predatory beetles and lacewings by maintaining flowering border strips.",
+    "chemical_control": "No chemical intervention required."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "common_name": "Bell Pepper Bacterial Spot",
+    "scientific_pathogen": "Xanthomonas euvesicatoria (Bacterium)",
+    "symptoms": "Water-soaked spots on leaves that turn dark brown/black with pale centers; severe premature leaf drop exposing fruit to sunscald.",
+    "cultural_control": "Rotate away from peppers and tomatoes for 3 years. Plow under crop debris immediately after final harvest.",
+    "biological_control": "Foliar sprays of Reynoutria sachalinensis (Giant Knotweed extract) or Bacillus amyloliquefaciens.",
+    "chemical_control": "Last resort (ETL: First appearance of leaf spots): Copper hydroxide bactericide applied during dry weather."
+  },
+  "Pepper,_bell___healthy": {
+    "common_name": "Healthy Bell Pepper Foliage",
+    "scientific_pathogen": "None (Healthy Plant)",
+    "symptoms": "Glossy, dark green leaves with intact margins and healthy blossom development.",
+    "cultural_control": "Maintain steady soil moisture to prevent blossom-end rot and scout undersides of leaves weekly for aphids.",
+    "biological_control": "Periodic foliar misting with cold-pressed Neem oil (0.5%) as a broad-spectrum preventative deterrent.",
+    "chemical_control": "No chemical intervention required."
+  }
+}
