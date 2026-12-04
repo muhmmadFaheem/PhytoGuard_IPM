@@ -23,7 +23,10 @@ class HomeDashboardScreen extends StatelessWidget {
           children: [
             Icon(Icons.spa_rounded, size: 24),
             SizedBox(width: 8),
-            Text('PhytoGuard IPM', style: TextStyle(fontWeight: FontWeight.bold)),
+            Text(
+              'PhytoGuard IPM',
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
           ],
         ),
       ),
@@ -93,11 +96,16 @@ class HomeDashboardScreen extends StatelessWidget {
                             foregroundColor: AppColors.primaryForestGreen,
                           ),
                           onPressed: () {
-                            context.read<ScannerProvider>().scanLeaf(ImageSource.camera);
+                            context.read<ScannerProvider>().scanLeaf(
+                              ImageSource.camera,
+                            );
                             onNavigateToScanner();
                           },
                           icon: const Icon(Icons.camera_alt_rounded),
-                          label: const Text('Capture Leaf', style: TextStyle(fontWeight: FontWeight.bold)),
+                          label: const Text(
+                            'Capture Leaf',
+                            style: TextStyle(fontWeight: FontWeight.bold),
+                          ),
                         ),
                       ),
                       const SizedBox(width: 10),
@@ -105,11 +113,18 @@ class HomeDashboardScreen extends StatelessWidget {
                         style: OutlinedButton.styleFrom(
                           foregroundColor: Colors.white,
                           side: const BorderSide(color: Colors.white70),
-                          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 14,
+                            vertical: 14,
+                          ),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(12),
+                          ),
                         ),
                         onPressed: () {
-                          context.read<ScannerProvider>().scanLeaf(ImageSource.gallery);
+                          context.read<ScannerProvider>().scanLeaf(
+                            ImageSource.gallery,
+                          );
                           onNavigateToScanner();
                         },
                         icon: const Icon(Icons.photo_library_rounded),
@@ -125,10 +140,16 @@ class HomeDashboardScreen extends StatelessWidget {
             // Field Scouting Summary
             Card(
               child: ListTile(
-                contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                contentPadding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 8,
+                ),
                 leading: const CircleAvatar(
                   backgroundColor: AppColors.lightMintSurface,
-                  child: Icon(Icons.analytics_outlined, color: AppColors.primaryForestGreen),
+                  child: Icon(
+                    Icons.analytics_outlined,
+                    color: AppColors.primaryForestGreen,
+                  ),
                 ),
                 title: const Text(
                   'Offline Field Scouting Records',

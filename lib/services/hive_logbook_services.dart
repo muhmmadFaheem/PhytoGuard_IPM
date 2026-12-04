@@ -1,5 +1,5 @@
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:plantphyto_ipm/models/scoutinglog_model.dart';
+import '../models/scoutinglog_model.dart';
 
 class HiveLogbookService {
   static const String boxName = 'scouting_logs_box';
