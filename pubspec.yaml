@@ -45,6 +45,7 @@ dependencies:
   geolocator: ^12.0.0
   intl: ^0.19.0
   tflite_flutter: ^0.12.1
+  share_plus: ^13.3.1
 
 dev_dependencies:
   flutter_test:
@@ -73,9 +74,9 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
   
-    - asset/data/ipm_database.json
-    # - assets/ml/phytoguard_model.tflite
-    # - assets/ml/labels.txt
+    - assets/data/ipm_database.json
+    - assets/data/ml_model/phytoguard_model.tflite
+    - assets/data/ml_model/labels.txt
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

@@ -5,7 +5,7 @@ import '../models/weather_risk_model.dart';
 
 class WeatherService {
   // Replace with your OpenWeatherMap API key
-  static const String _apiKey = 'YOUR_OPENWEATHERMAP_API_KEY';
+  static const String _apiKey = '7331336640e8e94768afe3a10e858d5d';
 
   Future<WeatherRiskModel> fetchMicroclimateRisk() async {
     try {

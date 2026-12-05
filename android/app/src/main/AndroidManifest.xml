@@ -1,4 +1,26 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://android.com">
+
+    <!-- Internet for OpenWeatherMap API -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Camera & Gallery Permissions for Leaf Scanning -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
+    <!-- GPS Location Permissions for Microclimate Risk Alert -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:label="PhytoGuard IPM"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <!-- ... baqi existing code ... -->
+    </application>
+</manifest>
+
     <application
         android:label="plantphyto_ipm"
         android:name="${applicationName}"

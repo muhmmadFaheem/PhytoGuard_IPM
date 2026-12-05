@@ -1,8 +1,10 @@
 import 'dart:io';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:plantphyto_ipm/constants/app_colors.dart';
 import 'package:plantphyto_ipm/providers/log_book_provider.dart';
+import 'package:plantphyto_ipm/services/csv_export_service.dart';
 import 'package:provider/provider.dart';
 
 class FieldLogbookScreen extends StatelessWidget {
@@ -16,6 +18,27 @@ class FieldLogbookScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Offline Field Logbook'),
+        actions: [
+          if (logs.isNotEmpty)
+            IconButton(
+              icon: const Icon(Icons.ios_share_rounded),
+              tooltip: 'Export CSV Report',
+              onPressed: () async {
+                try {
+                  await CsvExportService.exportAndShareLogs(logs);
+                } catch (e) {
+                  if (context.mounted) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      SnackBar(
+                        content: Text('Export failed: $e'),
+                        backgroundColor: AppColors.dangerRed,
+                      ),
+                    );
+                  }
+                }
+              },
+            ),
+        ],
       ),
       body: logs.isEmpty
           ? const Center(
@@ -43,7 +66,6 @@ class FieldLogbookScreen extends StatelessWidget {
               itemBuilder: (context, index) {
                 final item = logs[index];
                 final formattedDate = DateFormat('dd MMM yyyy • hh:mm a').format(item.dateTime);
-                final imageFile = File(item.imagePath);
 
                 return Card(
                   child: Padding(
@@ -51,22 +73,7 @@ class FieldLogbookScreen extends StatelessWidget {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        ClipRRect(
-                          borderRadius: BorderRadius.circular(10),
-                          child: imageFile.existsSync()
-                              ? Image.file(
-                                  imageFile,
-                                  width: 72,
-                                  height: 72,
-                                  fit: BoxFit.cover,
-                                )
-                              : Container(
-                                  width: 72,
-                                  height: 72,
-                                  color: AppColors.lightMintSurface,
-                                  child: const Icon(Icons.eco, color: AppColors.primaryForestGreen),
-                                ),
-                        ),
+                        _buildThumbnail(item.imagePath),
                         const SizedBox(width: 12),
                         Expanded(
                           child: Column(
@@ -113,6 +120,43 @@ class FieldLogbookScreen extends StatelessWidget {
                 );
               },
             ),
+    );
+  }
+
+  Widget _buildThumbnail(String imagePath) {
+    if (kIsWeb) {
+      return ClipRRect(
+        borderRadius: BorderRadius.circular(10),
+        child: Image.network(
+          imagePath,
+          width: 72,
+          height: 72,
+          fit: BoxFit.cover,
+          errorBuilder: (_, __, ___) => _fallbackIcon(),
+        ),
+      );
+    }
+
+    final imageFile = File(imagePath);
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(10),
+      child: imageFile.existsSync()
+          ? Image.file(
+              imageFile,
+              width: 72,
+              height: 72,
+              fit: BoxFit.cover,
+            )
+          : _fallbackIcon(),
+    );
+  }
+
+  Widget _fallbackIcon() {
+    return Container(
+      width: 72,
+      height: 72,
+      color: AppColors.lightMintSurface,
+      child: const Icon(Icons.eco, color: AppColors.primaryForestGreen),
     );
   }
 }
