@@ -10,7 +10,6 @@ import 'providers/weather_provider.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Initialize Hive Local NoSQL Database
   await HiveLogbookService.initHive();
 
   runApp(

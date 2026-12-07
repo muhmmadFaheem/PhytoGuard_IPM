@@ -10,12 +10,10 @@ class CsvExportService {
 
     final StringBuffer csvBuffer = StringBuffer();
 
-    // CSV Header Row
     csvBuffer.writeln(
       'Record ID,Date & Time,Detected Crop & Disease,Confidence (%),Field Location Note,IPM Action Taken',
     );
 
-    // CSV Data Rows
     for (final log in logs) {
       final formattedDate =
           DateFormat('yyyy-MM-dd HH:mm').format(log.dateTime);
@@ -29,7 +27,6 @@ class CsvExportService {
       );
     }
 
-    // Save temporary CSV file
     final Directory tempDir = await getTemporaryDirectory();
     final String timestamp =
         DateFormat('yyyyMMdd_HHmm').format(DateTime.now());
@@ -38,7 +35,6 @@ class CsvExportService {
 
     await csvFile.writeAsString(csvBuffer.toString());
 
-    // Open native share sheet (WhatsApp, Gmail, Drive, etc.)
     await Share.shareXFiles(
       [XFile(csvFile.path)],
       subject: 'PhytoGuard IPM - Field Scouting Report',

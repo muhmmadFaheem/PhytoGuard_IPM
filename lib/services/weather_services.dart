@@ -4,8 +4,7 @@ import 'package:http/http.dart' as http;
 import '../models/weather_risk_model.dart';
 
 class WeatherService {
-  // Replace with your OpenWeatherMap API key
-  static const String _apiKey = '7331336640e8e94768afe3a10e858d5d';
+  static const String _apiKey = '';
 
   Future<WeatherRiskModel> fetchMicroclimateRisk() async {
     try {
@@ -16,7 +15,6 @@ class WeatherService {
 
       if (permission == LocationPermission.deniedForever ||
           permission == LocationPermission.denied) {
-        // Fallback offline/default microclimate check if GPS is disabled
         return _evaluateRisk(26.5, 82, 'Field Station (Default)');
       }
 
@@ -59,7 +57,6 @@ class WeatherService {
       );
     }
 
-    // Rule 2: High Bacterial/Vector (Insect) Risk: Temp > 30°C AND Humidity < 50%
     if (tempC > 30.0 && humidity < 50) {
       return WeatherRiskModel(
         temperatureC: tempC,
@@ -72,7 +69,6 @@ class WeatherService {
       );
     }
 
-    // Rule 3: Low/Moderate Risk
     return WeatherRiskModel(
       temperatureC: tempC,
       humidityPercent: humidity,

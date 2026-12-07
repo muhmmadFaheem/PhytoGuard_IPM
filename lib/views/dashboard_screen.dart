@@ -58,7 +58,6 @@ class HomeDashboardScreen extends StatelessWidget {
               ),
             const SizedBox(height: 22),
 
-            // Quick Foliar Scan Action Card
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
@@ -137,7 +136,6 @@ class HomeDashboardScreen extends StatelessWidget {
             ),
             const SizedBox(height: 22),
 
-            // Field Scouting Summary
             Card(
               child: ListTile(
                 contentPadding: const EdgeInsets.symmetric(

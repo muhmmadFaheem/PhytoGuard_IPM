@@ -2,7 +2,7 @@ import 'package:plantphyto_ipm/models/ipm_protocol_models.dart';
 
 class PredictionResultModel {
   final String rawLabel;
-  final double confidence; // 0.0 to 100.0
+  final double confidence; 
   final String imagePath;
   final IpmProtocolModel ipmProtocol;
 
